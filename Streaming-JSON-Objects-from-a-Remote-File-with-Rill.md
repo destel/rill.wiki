@@ -1,4 +1,4 @@
-This code demonstrates how to transform a JSON array streamed from a remote URL into a rill stream of objects. This approach allows processing JSON on the fly without allocating memory for all objects.
+This code demonstrates how to transform a JSON array streamed from a remote URL into a rill stream of objects. This approach allows processing JSON concurrently and on the fly without allocating memory for all objects.
 
 The `StreamJSONArray` generic reusable function takes a `io.ReadCloser` (which can be obtained from an HTTP response body) and a variadic list of keys to navigate to the desired JSON array. It returns a stream of objects of type T.
 
