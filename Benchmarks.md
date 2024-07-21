@@ -1,4 +1,4 @@
-To better understand the performance characteristics of Rill, a series of benchmarks were performed on a MacBook Pro M2 Max. Each benchmark is performed against a channel of 100k integers, at different levels of concurrency, and with varying amounts of work per iteration:
+To better understand the performance characteristics of Rill, a series of benchmarks were performed on a MacBook Pro M2 Max. Each benchmark is performed against a channel of 100k integers, at different levels of concurrency (1,2,4,8), and with varying amounts of work per iteration:
 - A busy loop was used to simulate a CPU-bound workload
 - time.Sleep was used to simulate an I/O-bound workload
 
@@ -10,7 +10,7 @@ Additionally, there are two benchmarks that serve as baselines:
 
 
 
-| Method | Concurrency | 1μs busy loop | 10μs busy loop | 1μs sleep | 10μs sleep | Allocs/op | B/op |
+| Method | n | 1μs busy loop | 10μs busy loop | 1μs sleep | 10μs sleep | Allocs/op | B/op |
 |--------|---------|----------------|-----------------|-----------|------------|-----------|------|
 | ErrGroupWithSetLimit | 1 | 218531833 ns/op | 1146390499 ns/op | 481882764 ns/op | 1569552834 ns/op | 200001 | 5600136 |
 | ErrGroupWithSetLimit | 2 | 124182653 ns/op | 590644854 ns/op | 293238573 ns/op | 766368792 ns/op | 200007 | 5602990 |
