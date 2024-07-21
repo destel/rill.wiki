@@ -12,7 +12,7 @@ Additionally, there are two benchmarks that serve as baselines:
 
 | Method | n | 1μs busy loop | 10μs busy loop | 1μs sleep | 10μs sleep | Allocs/op | B/op |
 |--------|---------|----------------|-----------------|-----------|------------|-----------|------|
-| ErrGroupWithSetLimit | 1 | 218531833 ns/op | 1146390499 ns/op | 481882764 ns/op | 1569552834 ns/op | 200001 | 5600136 |
+| ErrGroupWithSetLimit | 1 | 218531833&nbsp;ns/op | 1146390499&nbsp;ns/op | 481882764&nbsp;ns/op | 1569552834&nbsp;ns/op | 200001 | 5600136 |
 | ErrGroupWithSetLimit | 2 | 124182653 ns/op | 590644854 ns/op | 293238573 ns/op | 766368792 ns/op | 200007 | 5602990 |
 | ErrGroupWithSetLimit | 4 | 116164097 ns/op | 347600042 ns/op | 134030745 ns/op | 394443472 ns/op | 200010 | 5605173 |
 | ErrGroupWithSetLimit | 8 | 116755486 ns/op | 251444742 ns/op | 76061694 ns/op | 218647817 ns/op | 200000 | 5600053 |
